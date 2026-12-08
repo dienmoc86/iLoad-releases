@@ -12,11 +12,11 @@ từ hơn 1.800 trang (YouTube, Facebook, TikTok, Bilibili, Douyin…), tải c�
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iLoad cho Windows**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.4/iLoad-Setup-1.3.4.exe) · iLoad-Setup-1.3.4.exe · khoảng 44 MB |
-| 🍎 **Mac chip Apple** (M1 trở lên), macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.3/iLoad-1.3.3-macOS-arm64.dmg) · iLoad-1.3.3-macOS-arm64.dmg · khoảng 53 MB |
+| 🍎 **Mac chip Apple** (M1 trở lên), macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.4/iLoad-1.3.4-macOS-arm64.dmg) · iLoad-1.3.4-macOS-arm64.dmg · khoảng 53 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iLoad-releases/releases).
 
-**Bản hiện có:** **1.3.4** cho Windows (09/12/2026), **1.3.3** cho Mac (08/12/2026). Bản Mac mới ra từ 1.3.2: gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang)
+**Bản hiện có:** **1.3.4** cho Windows và Mac (09/12/2026). Bản Mac mới ra từ 1.3.2: gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang)
 kèm ảnh chụp màn hình là giúp iLoad tốt lên rất nhiều. Mac chip Intel chưa có bản cài.
 
 ### Cài đặt trên Windows
@@ -33,7 +33,7 @@ kèm ảnh chụp màn hình là giúp iLoad tốt lên rất nhiều. Mac chip 
 
 ### Cài đặt trên Mac
 
-1. Mở file `iLoad-1.3.3-macOS-arm64.dmg`, kéo **iLoad** vào thư mục **Applications** (Ứng dụng).
+1. Mở file `iLoad-1.3.4-macOS-arm64.dmg`, kéo **iLoad** vào thư mục **Applications** (Ứng dụng).
 2. **Mở lần đầu (chỉ làm một lần):** iLoad chưa được Apple công chứng nên macOS báo không xác minh được nhà phát triển. Hãy **chuột
    phải vào iLoad → Mở → Mở**. Vẫn bị chặn thì vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới cùng, bấm
    **Vẫn mở**.
