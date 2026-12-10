@@ -11,17 +11,17 @@ từ hơn 1.800 trang (YouTube, Facebook, TikTok, Bilibili, Douyin…), tải c�
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iLoad cho Windows**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.4/iLoad-Setup-1.3.4.exe) · iLoad-Setup-1.3.4.exe · khoảng 44 MB |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iLoad cho Windows**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.5/iLoad-Setup-1.3.5.exe) · iLoad-Setup-1.3.5.exe · khoảng 44 MB |
 | 🍎 **Mac chip Apple** (M1 trở lên), macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.4/iLoad-1.3.4-macOS-arm64.dmg) · iLoad-1.3.4-macOS-arm64.dmg · khoảng 53 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iLoad-releases/releases).
 
-**Bản hiện có:** **1.3.4** cho Windows và Mac (09/12/2026). Bản Mac mới ra từ 1.3.2: gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang)
+**Bản hiện có:** **1.3.5** cho Windows (10/12/2026), **1.3.4** cho Mac (09/12/2026). Bản Mac mới ra từ 1.3.2: gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang)
 kèm ảnh chụp màn hình là giúp iLoad tốt lên rất nhiều. Mac chip Intel chưa có bản cài.
 
 ### Cài đặt trên Windows
 
-1. Chạy file `iLoad-Setup-1.3.4.exe`.
+1. Chạy file `iLoad-Setup-1.3.5.exe`.
 2. Nếu Windows hiện bảng xanh *"Windows đã bảo vệ máy tính của bạn"*: bấm **Thông tin bổ sung** → **Vẫn chạy**. Bảng này hiện vì
    iLoad chưa có chữ ký số trả phí, không phải vì có virus.
 3. Windows hỏi quyền cài vào máy thì bấm **Có**, rồi làm theo hướng dẫn. Nên tick **Khởi động cùng Windows** để iLoad luôn sẵn sàng
