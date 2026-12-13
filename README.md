@@ -12,14 +12,14 @@ từ hơn 1.800 trang (YouTube, Facebook, TikTok, Bilibili, Douyin…), tải c�
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iLoad cho Windows**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.5/iLoad-Setup-1.3.5.exe) · iLoad-Setup-1.3.5.exe · khoảng 44 MB |
-| 🍎 **Mac chip Apple** (M1 trở lên), macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac chip Apple**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.5/iLoad-1.3.5-macOS-arm64.dmg) · iLoad-1.3.5-macOS-arm64.dmg · khoảng 51 MB |
+| 🍎 **Mac chip Apple** (M1 trở lên), macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac chip Apple**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.6/iLoad-1.3.6-macOS-arm64.dmg) · iLoad-1.3.6-macOS-arm64.dmg · khoảng 52 MB |
 | 🍎 **Mac chip Intel**, macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac chip Intel**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.5/iLoad-1.3.5-macOS-x86_64.dmg) · iLoad-1.3.5-macOS-x86_64.dmg · khoảng 56 MB |
 
 Không rõ máy Mac dùng chip gì: bấm menu Apple ở góc trái trên màn hình → **Giới thiệu về máy Mac này**.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iLoad-releases/releases).
 
-**Bản hiện có:** **1.3.5** cho Windows (10/12/2026), Mac chip Apple (13/12/2026) và Mac chip Intel
+**Bản hiện có:** **1.3.6** cho Mac chip Apple (13/12/2026), **1.3.5** cho Windows (10/12/2026) và Mac chip Intel
 (13/12/2026, bản Intel đầu tiên). Bản Mac mới ra từ 1.3.2: gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang)
 kèm ảnh chụp màn hình là giúp iLoad tốt lên rất nhiều.
 
@@ -37,7 +37,7 @@ kèm ảnh chụp màn hình là giúp iLoad tốt lên rất nhiều.
 
 ### Cài đặt trên Mac
 
-1. Mở file `.dmg` đúng với chip của máy (`iLoad-1.3.5-macOS-arm64.dmg` cho chip Apple, `iLoad-1.3.5-macOS-x86_64.dmg` cho chip
+1. Mở file `.dmg` đúng với chip của máy (`iLoad-1.3.6-macOS-arm64.dmg` cho chip Apple, `iLoad-1.3.5-macOS-x86_64.dmg` cho chip
    Intel), kéo **iLoad** vào thư mục **Applications** (Ứng dụng). Đang dùng bản cũ: thoát iLoad (**⌘Q**) trước, rồi kéo vào và chọn
    **Thay thế**. Cài đặt và danh sách tải được giữ nguyên.
 2. **Mở lần đầu (chỉ làm một lần):** iLoad chưa được Apple công chứng nên macOS báo không xác minh được nhà phát triển. Hãy **chuột
@@ -88,6 +88,8 @@ Vào **Cài đặt → Thành phần bổ trợ** (hoặc bấm *Cài ngay* tron
 - **Chặn quảng cáo toàn máy:** chặn quảng cáo, theo dõi và trang độc hại cho mọi trình duyệt, ứng dụng, game (danh sách StevenBlack,
   hostsVN, tuỳ chọn chặn web cờ bạc). Trên Windows danh sách tự cập nhật mỗi ngày, không hỏi quyền lại. Tắt hoặc gỡ iLoad là gỡ sạch.
 - **Quảng cáo YouTube:** tiện ích trình duyệt chặn quảng cáo YouTube từ gốc, cả ở trang chủ, kết quả tìm kiếm và Shorts.
+- **Tự báo bản mới** (từ bản 1.3.6): mỗi ngày iLoad hỏi GitHub một lần, có bản mới thì báo và tải giúp bộ cài, không tự cài ngầm.
+  Đang dùng 1.3.5 trở về trước thì cần tự tải bản mới ở trang này một lần.
 - **Giao diện** tối / sáng, tiếng Việt, chạy ẩn dưới khay hệ thống (Mac: thanh menu).
 
 **Phím tắt:** `Ctrl+N` thêm link · `Ctrl+V` dán một hoặc nhiều link · `Ctrl+F` tìm · `Space` tạm dừng / tiếp tục · `Enter` mở file
