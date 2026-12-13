@@ -12,14 +12,14 @@ từ hơn 1.800 trang (YouTube, Facebook, TikTok, Bilibili, Douyin…), tải c�
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iLoad cho Windows**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.5/iLoad-Setup-1.3.5.exe) · iLoad-Setup-1.3.5.exe · khoảng 44 MB |
-| 🍎 **Mac chip Apple** (M1 trở lên), macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac chip Apple**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.4/iLoad-1.3.4-macOS-arm64.dmg) · iLoad-1.3.4-macOS-arm64.dmg · khoảng 53 MB |
+| 🍎 **Mac chip Apple** (M1 trở lên), macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac chip Apple**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.5/iLoad-1.3.5-macOS-arm64.dmg) · iLoad-1.3.5-macOS-arm64.dmg · khoảng 51 MB |
 | 🍎 **Mac chip Intel**, macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac chip Intel**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.5/iLoad-1.3.5-macOS-x86_64.dmg) · iLoad-1.3.5-macOS-x86_64.dmg · khoảng 56 MB |
 
 Không rõ máy Mac dùng chip gì: bấm menu Apple ở góc trái trên màn hình → **Giới thiệu về máy Mac này**.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iLoad-releases/releases).
 
-**Bản hiện có:** **1.3.5** cho Windows (10/12/2026), **1.3.4** cho Mac chip Apple (09/12/2026), **1.3.5** cho Mac chip Intel
+**Bản hiện có:** **1.3.5** cho Windows (10/12/2026), Mac chip Apple (13/12/2026) và Mac chip Intel
 (13/12/2026, bản Intel đầu tiên). Bản Mac mới ra từ 1.3.2: gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang)
 kèm ảnh chụp màn hình là giúp iLoad tốt lên rất nhiều.
 
@@ -37,8 +37,9 @@ kèm ảnh chụp màn hình là giúp iLoad tốt lên rất nhiều.
 
 ### Cài đặt trên Mac
 
-1. Mở file `.dmg` đúng với chip của máy (`iLoad-1.3.4-macOS-arm64.dmg` cho chip Apple, `iLoad-1.3.5-macOS-x86_64.dmg` cho chip
-   Intel), kéo **iLoad** vào thư mục **Applications** (Ứng dụng).
+1. Mở file `.dmg` đúng với chip của máy (`iLoad-1.3.5-macOS-arm64.dmg` cho chip Apple, `iLoad-1.3.5-macOS-x86_64.dmg` cho chip
+   Intel), kéo **iLoad** vào thư mục **Applications** (Ứng dụng). Đang dùng bản cũ: thoát iLoad (**⌘Q**) trước, rồi kéo vào và chọn
+   **Thay thế**. Cài đặt và danh sách tải được giữ nguyên.
 2. **Mở lần đầu (chỉ làm một lần):** iLoad chưa được Apple công chứng nên macOS báo không xác minh được nhà phát triển. Hãy **chuột
    phải vào iLoad → Mở → Mở**. Vẫn bị chặn thì vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới cùng, bấm
    **Vẫn mở**.
