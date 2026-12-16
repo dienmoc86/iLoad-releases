@@ -12,14 +12,14 @@ từ hơn 1.800 trang (YouTube, Facebook, TikTok, Bilibili, Douyin…), tải c�
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iLoad cho Windows**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.7/iLoad-Setup-1.3.7.exe) · iLoad-Setup-1.3.7.exe · khoảng 44 MB |
-| 🍎 **Mac chip Apple** (M1 trở lên), macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac chip Apple**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.6/iLoad-1.3.6-macOS-arm64.dmg) · iLoad-1.3.6-macOS-arm64.dmg · khoảng 52 MB |
+| 🍎 **Mac chip Apple** (M1 trở lên), macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac chip Apple**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.7/iLoad-1.3.7-macOS-arm64.dmg) · iLoad-1.3.7-macOS-arm64.dmg · khoảng 52 MB |
 | 🍎 **Mac chip Intel**, macOS 12 trở lên | [**⬇️ Tải iLoad cho Mac chip Intel**](https://github.com/dienmoc86/iLoad-releases/releases/download/v1.3.5/iLoad-1.3.5-macOS-x86_64.dmg) · iLoad-1.3.5-macOS-x86_64.dmg · khoảng 56 MB |
 
 Không rõ máy Mac dùng chip gì: bấm menu Apple ở góc trái trên màn hình → **Giới thiệu về máy Mac này**.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iLoad-releases/releases).
 
-**Bản hiện có:** **1.3.7** cho Windows (16/12/2026), **1.3.6** cho Mac chip Apple (13/12/2026), **1.3.5** cho Mac chip Intel
+**Bản hiện có:** **1.3.7** cho Windows và Mac chip Apple (16/12/2026), **1.3.5** cho Mac chip Intel
 (13/12/2026, bản Intel đầu tiên). Bản Mac mới ra từ 1.3.2: gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang)
 kèm ảnh chụp màn hình là giúp iLoad tốt lên rất nhiều.
 
@@ -37,7 +37,7 @@ kèm ảnh chụp màn hình là giúp iLoad tốt lên rất nhiều.
 
 ### Cài đặt trên Mac
 
-1. Mở file `.dmg` đúng với chip của máy (`iLoad-1.3.6-macOS-arm64.dmg` cho chip Apple, `iLoad-1.3.5-macOS-x86_64.dmg` cho chip
+1. Mở file `.dmg` đúng với chip của máy (`iLoad-1.3.7-macOS-arm64.dmg` cho chip Apple, `iLoad-1.3.5-macOS-x86_64.dmg` cho chip
    Intel), kéo **iLoad** vào thư mục **Applications** (Ứng dụng). Đang dùng bản cũ: thoát iLoad (**⌘Q**) trước, rồi kéo vào và chọn
    **Thay thế**. Cài đặt và danh sách tải được giữ nguyên.
 2. **Mở lần đầu (chỉ làm một lần):** iLoad chưa được Apple công chứng nên macOS báo không xác minh được nhà phát triển. Hãy **chuột
@@ -75,7 +75,7 @@ Vào **Cài đặt → Thành phần bổ trợ** (hoặc bấm *Cài ngay* tron
   đầu. Có hàng đợi, giới hạn tốc độ, tắt máy khi tải xong.
 - **Bắt link ngay trên trình duyệt:** bấm tải trên Chrome, Edge, Cốc Cốc, Brave… là file tự sang iLoad (kèm phiên đăng nhập của
   trang). Chỉ cần cài tiện ích iLoad một lần.
-- **iLoad không tải được thì trình duyệt tải** (từ bản 1.3.6 cho Windows): link chỉ dùng một lần, file tạo ra khi bấm nút trên trang…
+- **iLoad không tải được thì trình duyệt tải** (Windows từ bản 1.3.6, Mac từ bản 1.3.7): link chỉ dùng một lần, file tạo ra khi bấm nút trên trang…
   vẫn về máy qua trình duyệt. Lượt tải bị lỗi có nút **Tải bằng trình duyệt**, không cần tắt hay gỡ iLoad.
 - **Tải video từ hơn 1.800 trang:** YouTube, Facebook, TikTok, Instagram, X, Vimeo… Chọn chất lượng tới 4K, tách riêng nhạc MP3, tải
   kèm phụ đề, danh sách phát. Nút **Tải video** hiện ngay trên video đang xem.
